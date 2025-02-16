@@ -98,3 +98,9 @@ if st.button("Submit"):
 * The model generates a response, which is then added as an AIMessage.
 * The chatbot’s response (response.content) is displayed on the app using st.write().
 * If the input field is empty and the user presses the button, a warning message is shown.
+
+#  Running in Jupyter Notebook
+
+To use this code in Jupyter Notebook, follow these steps:
+
+  1.Install Jupyter (if not already installed)
