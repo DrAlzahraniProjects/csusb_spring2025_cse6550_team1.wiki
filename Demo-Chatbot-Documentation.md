@@ -11,4 +11,28 @@ Ensure you have the following installed:
   * Virtual Environment (Optional but recommended
 * ## Clone the Repository
 
+
+``` bash
 git clone https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1.wiki.git
+cd csusb_spring2025_cse6550_team1 
+```
+ # Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+# Set Up API Key
+
+### Before running the application ,Set up your Groq API Key:
+
+``` bash
+export GROQ_API_KEY="your_api_key_here"  # Linux/Mac
+set GROQ_API_KEY="your_api_key_here"  # Windows (cmd)
+$env:GROQ_API_KEY="your_api_key_here"  # Windows (PowerShell)
+```
+# Running the Chatbot
+### To launch the Streamlit app:
+```bash
+streamlit run app.py
+```
+ # Code Structure
+## app.py
