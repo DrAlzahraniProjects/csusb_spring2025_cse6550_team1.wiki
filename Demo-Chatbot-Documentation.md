@@ -10,3 +10,5 @@ Ensure you have the following installed:
   * pip (Python package manager)
   * Virtual Environment (Optional but recommended
 * ## Clone the Repository
+
+git clone https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1.wiki.git
