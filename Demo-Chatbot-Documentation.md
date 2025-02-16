@@ -112,3 +112,51 @@ pip install jupyter
 jupyter notebook
 ```
 3.Create a new Notebook and execute the following:
+```bash
+import os
+from langchain.chat_models import init_chat_model
+from langchain.schema import SystemMessage, HumanMessage, AIMessage
+from IPython.display import display, HTML
+
+# Fetch API key (from environment variable or manually)
+apik = os.getenv("GROQ_API_KEY")
+if not apik:
+    raise ValueError("Error: Please set your GROQ_API_KEY environment variable.")
+
+# Initialize the chat model with the provided API key
+chat = init_chat_model("llama-3.1-8b-instant", model_provider="groq")
+
+# Initialize conversation messages
+messages = [SystemMessage(content="You are an AI assistant that will help.")]
+
+# Function to display the chatbot UI in the notebook
+def display_chatbot_ui():
+    display(HTML('CSUSB Chatbot Assistant'))
+    display(HTML('Spring 2025 Team 1'))
+    
+    user_input = input("Enter your Message: ")  # Get input from user
+
+    if user_input:
+        # Add user's input to the conversation
+        messages.append(HumanMessage(content=user_input))
+        
+        # Get the response from the chatbot
+        response = chat.invoke(messages)
+        ai_message = AIMessage(content=response.content)
+        
+        # Add AI's response to the conversation
+        messages.append(ai_message)
+        
+        # Display the response
+        display(HTML(f'CSUSB Chatbot response: {response.content}'))
+    else:
+        display(HTML('Please enter a message before you submit.'))
+
+# Display the UI and interact with the chatbot
+display_chatbot_ui()
+```
+## Troubleshooting
+
+* API Key Issue → Make sure the GROQ_API_KEY is set properly.
+* ModuleNotFoundError → Execute pip install -r requirements.txt to install the necessary packages.
+* Streamlit App Not Launching → Try restarting and run the app with streamlit run app.py.     
