@@ -1,5 +1,4 @@
-# AI Chatbot (Python Dockerized WebApp)
-
+# CSUSB Study Podcast Assistant Chatbot 
  * ## Project Overview
 
      The goal of this project is to build an AI-powered chatbot with Retrieval-Augmented Generation (RAG) functionality, packaged and deployed as a 
