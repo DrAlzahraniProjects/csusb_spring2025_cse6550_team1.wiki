@@ -104,3 +104,11 @@ if st.button("Submit"):
 To use this code in Jupyter Notebook, follow these steps:
 
   1.Install Jupyter (if not already installed)
+```bash
+pip install jupyter
+```
+2.Open Jupyter Notebook
+```bash
+jupyter notebook
+```
+3.Create a new Notebook and execute the following:
