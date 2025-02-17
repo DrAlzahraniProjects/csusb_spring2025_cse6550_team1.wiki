@@ -13,3 +13,5 @@ Group Name: [csusb_spring2025_cse6550_team1](https://github.com/DrAlzahraniProje
 Instructor: [Dr. Alzahrani, Nabeel](https://www.csusb.edu/faculty/nabeel-alzahrani)
 
 Course: CSE 6550: Software Engineer Concepts Spring 2025
+
+## Table of Contents
