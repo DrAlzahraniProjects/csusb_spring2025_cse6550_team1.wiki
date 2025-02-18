@@ -44,7 +44,18 @@
    The bot could not answer the question stating that it does not have real-time access to specific course schedules for CSUSB classes, but it did suggest checking the CSUSB course catalog website and also gave other options like the CSUSB registrar office as well. 
 
 * ## Questions it can answer:
+* What CSUSB class assist with creating a podcast?
 
+   The bot could answer the question and recommend classes for the user to take in order to assist with creating a podcast, it also recommended to check out the course catalog.
+* What do I need to start a podcast?
+
+   The bot could answer the question and gave a detailed list of equipment, software, and other requirements to start a podcast. Within the list it also gave the user some choices for different requirements.  
+* What is the best mic to start a podcast?
+
+   The bot could answer the question and gave a detailed list of microphones that can be used to start a podcast. It also sorted the list based on budget and preferences.
+* What is the best way to format a podcast?
+
+   The bot could answer the question and gave a detailed summary of ways to format a podcast. The bot was also helpful in labeling all the different sections in the summary and also gave a time frame that the user could take to complete the section.  
 
 
  * ## Repository
