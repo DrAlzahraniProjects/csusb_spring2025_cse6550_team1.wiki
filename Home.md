@@ -25,6 +25,7 @@
 
 * ## Questions the bot can not answer:
  * Who is the current president of CSUSB?
+
    The bot can not answer this question because of its knowledge cutoff point but it does suggest to search for a website 
 
  
