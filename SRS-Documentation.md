@@ -44,3 +44,5 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 5.4 [Software Quality Attributes](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#software-quality-attributes)  
 [Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#other-requirements)  
 [Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#appendices)  
+# 1. Introduction
+ This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant is an AI chatbot designed to help students and faculty interact with CSUSB study podcasts. Users can upload podcast PDFs, and the assistant generates relevant answers to their queries in under three seconds. It uses AI to process the content, provides citations, and allows users to rate responses. The system also implements rate-limiting to manage server resources. Built with Python and Docker, this tool enhances the learning experience by offering quick, accurate answers to podcast-related questions.
