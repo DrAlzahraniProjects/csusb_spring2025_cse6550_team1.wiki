@@ -29,7 +29,8 @@
    The bot can not answer this question because of its knowledge cutoff point but it does suggest to search for a website 
  * What is the deadline to apply to CSUSB for Fall 2025?
 
- The bot could not answer the question but did suggest visiting the CSUSB website and admissions office to be more specific it also stated its knowledge cutoff as a reason as well. 
+   The bot could not answer the question but did suggest visiting the CSUSB website and admissions office to be more specific it also stated its 
+   knowledge cutoff as a reason as well. 
  
 
 * ## Questions it can answer:
