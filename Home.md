@@ -23,12 +23,11 @@
 
  * Real-time Communication (for podcast bot only): WebSockets (using Socket.IO with Node.js)
 
-* ## Questions the bot can and cannot answer
- *Questions It can Answer
-asadas
+* ## Questions the bot can not answer:
+ 
 
- * Questions it can not answer
-asdasd
+* ##Questions it can not answer
+
 
 
  * ## Repository
