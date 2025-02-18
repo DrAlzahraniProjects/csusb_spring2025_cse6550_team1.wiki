@@ -26,7 +26,7 @@
 * ## Questions the bot can not answer:
  * Who is the current president of CSUSB?
 
-   The bot can not answer this question because of its knowledge cutoff point but it does suggest to search for a website 
+   The bot can not answer this question because of its knowledge cutoff point but it does suggest to search for the CSUSB website for the most current info 
  * What is the deadline to apply to CSUSB for Fall 2025?
 
    The bot could not answer the question but did suggest visiting the CSUSB website and admissions office to be more specific it also stated its 
