@@ -106,7 +106,7 @@ The system must be scalable to accommodate a growing number of users and queries
 # 6. Other Requirements
 Future updates will focus on maintaining the system's core objectives, including fast response times, security, and accessibility. Enhancements will ensure that queries continue to be answered in under 3 seconds and address emerging security threats. Updates will prioritize user data protection and ensure the system remains secure. Accessibility will be considered to ensure ease of use for all users, regardless of technical expertise. All updates will be carefully tested and documented to ensure smooth integration with the existing system.
 # Appendices
-**Appendix A: Glossary**
+## **Appendix A: Glossary**
 
 **Retrieval-Augmented Generation (RAG):** A technique that combines document retrieval with AI-generated responses to answer user queries by leveraging existing documents. This method enhances the chatbot's ability to answer specific queries accurately based on the content of uploaded PDFs.
 
@@ -130,7 +130,7 @@ Future updates will focus on maintaining the system's core objectives, including
 
 ---
 
-**Appendix B: Analysis Models**
+## **Appendix B: Analysis Models**
 
 The CSUSB Study Podcast Assistant employs a modular architecture, combining advanced AI techniques and document retrieval to provide relevant answers to user queries. The system utilizes a **Retrieval-Augmented Generation (RAG)** architecture, which first retrieves the relevant content from the uploaded podcast PDF and then generates AI-based responses. 
 
@@ -142,7 +142,7 @@ To ensure consistent performance, the system constantly monitors **response time
 
 ---
 
-**Appendix C: Project Data**
+## **Appendix C: Project Data**
 
 The CSUSB Study Podcast Assistant tracks a variety of key performance metrics to ensure the system is operating efficiently and providing a positive user experience:
 
