@@ -56,7 +56,9 @@
 * What is the best way to format a podcast?
 
    The bot could answer the question and gave a detailed summary of ways to format a podcast. The bot was also helpful in labeling all the different sections in the summary and also gave a time frame that the user could take to complete the section.  
+* Where can I upload my podcast for listening?
 
+   The bot could answer the question and gave a detailed list of sites and places where the user could upload their podcast. The bot also gave a summary on what each site offers in terms of podcasts, while also stating some requirements and preferences for the user to follow.
 
  * ## Repository
    [csusb_spring2025_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1)
