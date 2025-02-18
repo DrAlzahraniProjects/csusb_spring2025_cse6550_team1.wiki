@@ -23,5 +23,7 @@
 
  * Real-time Communication (for podcast bot only): WebSockets (using Socket.IO with Node.js)
 
+* ## Questions the bot can and cannot answer
+
  * ## Repository
    [csusb_spring2025_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1)
