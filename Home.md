@@ -31,7 +31,17 @@
 
    The bot could not answer the question but did suggest visiting the CSUSB website and admissions office to be more specific it also stated its 
    knowledge cutoff as a reason as well. 
- 
+* When do I need to submit my paper for my CSE 6550 class?
+
+   The bot could not answer the question stating that it was a large language model and also did not have class-specific data. It did suggest to visit the course syllabus and contact the professor in order to receive the most up to date information. 
+
+* When will a CSUSB podcast workshop be held?
+
+   The bot could not answer the question stating that it does not have real-time access to specific events information for CSUSB, but it did suggest checking the CSUSB website and also gave other options to locate that information.
+
+* When is the next CSUSB Podcast class open?
+
+   The bot could not answer the question stating that it does not have real-time access to specific course schedules for CSUSB classes, but it did suggest checking the CSUSB course catalog website and also gave other options like the CSUSB registrar office as well. 
 
 * ## Questions it can answer:
 
