@@ -26,7 +26,7 @@
 * ## Questions the bot can not answer:
  
 
-* ##Questions it can not answer
+* ## Questions it can not answer
 
 
 
