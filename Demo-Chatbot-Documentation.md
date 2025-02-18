@@ -1,5 +1,9 @@
  # Overview
-This project is an Study Podcast Assistant built with Streamlit, utilizing Llama 3 (8B-8192) through LangChain and the Groq API. The chatbot receives user input, processes it with an AI model, and generates a response.
+   The **CSUSB Study Podcast Assistant** is an AI-driven chatbot that allows users to upload a podcast PDF and ask questions based on its content. It 
+   uses **Streamlit** for the user interface and **LangChain** for document parsing and organizing the content for querying. The system leverages 
+   **FAISS** for efficient document retrieval and **Llama 3** via the **Groq API** for generating accurate and contextually relevant responses. The 
+   assistant enforces **rate-limiting** to ensure fair usage and **DoS protection** for system stability. Feedback from users helps improve the chatbot's 
+   performance over time, ensuring continuous refinement and better user experience. 
 
 # Installation
 
