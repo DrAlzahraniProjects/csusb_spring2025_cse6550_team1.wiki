@@ -42,8 +42,8 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 5.2 [Safety Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#safety-requirements)  
 5.3 [Security Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#security-requirements)  
 5.4 [Software Quality Attributes](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#software-quality-attributes)  
-[Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#other-requirements)  
-[Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#appendices)  
+6.[Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#other-requirements)  
+7.[Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#appendices)  
 # 1. Introduction
  This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant is an AI chatbot designed to help students and faculty interact with CSUSB study podcasts. Users can upload podcast PDFs, and the assistant generates relevant answers to their queries in under three seconds. It uses AI to process the content, provides citations, and allows users to rate responses. The system also implements rate-limiting to manage server resources. Built with Python and Docker, this tool enhances the learning experience by offering quick, accurate answers to podcast-related questions.
 ## 1.1 Purpose
@@ -105,7 +105,7 @@ The system will employ secure authentication mechanisms to ensure only authorize
 The system must be scalable to accommodate a growing number of users and queries without compromising performance. It should be able to handle higher traffic loads by expanding server resources or optimizing processing capabilities. Reliability is crucial, as the chatbot needs to consistently provide accurate and relevant answers to user queries, ensuring a dependable experience. Additionally, the user interface must be designed with usability in mind, offering an intuitive and easy-to-navigate layout that allows users to quickly upload their podcasts, interact with the chatbot, and receive responses with minimal effort.
 # 6. Other Requirements
 Future updates will focus on maintaining the system's core objectives, including fast response times, security, and accessibility. Enhancements will ensure that queries continue to be answered in under 3 seconds and address emerging security threats. Updates will prioritize user data protection and ensure the system remains secure. Accessibility will be considered to ensure ease of use for all users, regardless of technical expertise. All updates will be carefully tested and documented to ensure smooth integration with the existing system.
-# Appendices
+# 7. Appendices
 ## **Appendix A: Glossary**
 
 **Retrieval-Augmented Generation (RAG):** A technique that combines document retrieval with AI-generated responses to answer user queries by leveraging existing documents. This method enhances the chatbot's ability to answer specific queries accurately based on the content of uploaded PDFs.
