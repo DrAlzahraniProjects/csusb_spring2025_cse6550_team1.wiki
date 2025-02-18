@@ -108,52 +108,23 @@ Future updates will focus on maintaining the system's core objectives, including
 # 7. Appendices
 ## **Appendix A: Glossary**
 
-**Retrieval-Augmented Generation (RAG):** A technique that combines document retrieval with AI-generated responses to answer user queries by leveraging existing documents. This method enhances the chatbot's ability to answer specific queries accurately based on the content of uploaded PDFs.
-
-**LangChain:** A powerful framework for building applications that interact with large language models like ChatGPT. LangChain enhances the chatbot’s capabilities by providing efficient document parsing and NLP tools to generate relevant answers based on the podcast content.
-
-**Docker:** A containerization platform that ensures seamless deployment of the chatbot application by packaging the system, its dependencies, and configurations into portable containers. Docker simplifies the deployment process and ensures the application runs consistently across different environments.
-
-**Streamlit:** A Python-based framework for creating interactive web applications. It is used to build the user-friendly interface of the CSUSB Study Podcast Assistant, allowing users to upload podcast PDFs and interact with the chatbot effectively.
-
-**NeMo Guardrails:** A safety tool designed to enforce predefined interaction and safety rules within the chatbot system. It ensures that user interactions follow established protocols, maintaining the integrity and appropriateness of the responses generated.
-
-**Jupyter Notebook:** An interactive development environment that supports live code, visualizations, and documentation. Developers use Jupyter Notebook for testing and documenting the chatbot’s features, ensuring that each functionality is properly validated.
-
-**DoS Protection:** Denial-of-Service (DoS) protection is implemented to prevent the system from being overloaded by excessive queries. It restricts users to a maximum of 10 questions per minute to maintain system stability and performance.
-
-**Python:** The primary programming language used for building the CSUSB Study Podcast Assistant. Python is known for its versatility and wide support in AI, machine learning, and web development, making it the ideal language for this project.
-
-**Visual Studio Code:** The Integrated Development Environment (IDE) used for writing and debugging the chatbot’s code. It offers features such as version control, code completion, and debugging tools, which streamline the development process.
-
-**GitHub:** A version control platform that serves as the repository for the chatbot’s source code, documentation, and resources. GitHub is used for collaboration, managing project workflows, and tracking issues and pull requests.
-
----
+Retrieval-Augmented Generation (RAG): A technique combining document retrieval and AI responses to provide accurate answers based on uploaded PDFs.  
+LangChain: A framework for building applications with large language models, enabling efficient document parsing and NLP tasks.  
+Docker: A platform for containerizing the chatbot application, ensuring consistent deployment across environments.  
+Streamlit: A Python framework for creating the interactive user interface of the chatbot.  
+NeMo Guardrails: A tool to enforce safety and interaction rules within the chatbot to ensure appropriate responses.  
+Jupyter Notebook: An interactive environment for testing and documenting the chatbot’s features.  
+DoS Protection: A feature limiting user queries to 10 per minute to protect against overload.  
+Python: The primary programming language used to develop the chatbot, ideal for AI and web development.  
+Visual Studio Code: The IDE used for writing and debugging the chatbot’s code.  
+GitHub: A platform for version control, collaboration, and project management of the chatbot’s source code and documentation.
 
 ## **Appendix B: Analysis Models**
 
-The CSUSB Study Podcast Assistant employs a modular architecture, combining advanced AI techniques and document retrieval to provide relevant answers to user queries. The system utilizes a **Retrieval-Augmented Generation (RAG)** architecture, which first retrieves the relevant content from the uploaded podcast PDF and then generates AI-based responses. 
+The CSUSB Study Podcast Assistant is designed to enhance student learning by providing quick, contextually accurate answers to questions based on uploaded podcast PDFs. It leverages **Retrieval-Augmented Generation (RAG)** to combine document retrieval with AI-driven responses, ensuring high accuracy. The system processes user queries with **LangChain**, facilitating natural language understanding and seamless interaction. **FAISS** ensures efficient retrieval of relevant content from the podcast, and **ChatGPT** generates detailed, context-sensitive answers, which are presented with citations for easy verification. 
+NeMo Guardrails ensure that all interactions remain within safe and predefined boundaries, preventing inappropriate or irrelevant responses. Additionally, the chatbot includes a feedback system where users can rate responses, helping to fine-tune the accuracy of the AI model over time. The system maintains a quick response time of under 3 seconds, even under heavy load, and implements **DoS Protection** to prevent excessive queries from overwhelming the system. Security is prioritized through regular vulnerability checks using tools like **Burp Suite**, **ZAP**, and **Docker Scout**, ensuring the application complies with university data protection policies and maintains user privacy and system integrity.
 
-When a user asks a question, the system processes the input using **LangChain**, which facilitates NLP tasks like parsing and understanding the query. The relevant content from the podcast is then retrieved using **FAISS**, a vector database, to ensure that the response is contextually accurate and precise. The system generates the final answer using a large language model like **ChatGPT**, which is then displayed to the user along with citations and highlighted sections from the podcast.
-
-**NeMo Guardrails** ensures that the chatbot operates within predefined safety parameters, filtering out inappropriate or irrelevant responses. A feedback mechanism is also integrated into the system, allowing users to rate answers as “correct” or “incorrect,” which helps the system improve over time. 
-
-To ensure consistent performance, the system constantly monitors **response times**, aiming to provide answers in under 3 seconds, even during periods of high demand. Additionally, the system enforces **DoS Protection** to prevent abuse by limiting the number of queries a user can submit within a minute. Tools like **Burp Suite**, **Zed Attack Proxy (ZAP)**, and **Docker Scout** are used to regularly check for security vulnerabilities and ensure that the system complies with university data protection policies.
-
----
 
 ## **Appendix C: Project Data**
 
-The CSUSB Study Podcast Assistant tracks a variety of key performance metrics to ensure the system is operating efficiently and providing a positive user experience:
-
-- **chatbotResponseTime:** This metric tracks the response speed of the chatbot, with a target of providing answers in under 3 seconds to ensure a smooth user experience.
-  
-- **concurrentUsers:** The system can handle up to 100 users simultaneously without performance degradation, ensuring that users can interact with the chatbot without delays.
-
-- **feedbackRating:** This metric collects user feedback on the accuracy and relevance of the chatbot’s responses, providing valuable insights for system improvement.
-
-- **DoSProtection:** The system enforces rate-limiting by tracking the number of queries submitted by a user within a short time period. If a user exceeds the limit of 10 questions per minute, they are temporarily restricted from submitting more queries.
-
-- **citationList:** This metric stores a list of research paper citations that the chatbot references when answering questions, ensuring that the information provided is properly sourced and reliable.
-
-- **userEngagement:** This metric tracks user interactions, including the number of questions asked and user satisfaction ratings, enabling ongoing analysis to optimize the system’s performance and enhance the user experience.
+The CSUSB Study Podcast Assistant tracks several key performance metrics to ensure optimal system operation and a positive user experience. **chatbotResponseTime** monitors the time it takes for the chatbot to generate an answer, aiming to keep responses under 3 seconds for efficiency. The system is designed to handle **concurrentUsers**, supporting up to 100 simultaneous users without performance issues. **feedbackRating** collects user opinions on the chatbot's accuracy and relevance, offering insights for improvement. **DoSProtection** ensures fair usage by limiting users to 10 queries per minute, preventing overload. **citationList** stores references to research papers used by the chatbot, guaranteeing reliable information sources, while **userEngagement** tracks interactions and satisfaction to further optimize the system's performance.
