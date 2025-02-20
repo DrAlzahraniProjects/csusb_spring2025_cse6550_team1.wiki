@@ -11,6 +11,39 @@ The **user interaction** with the CSUSB Podcast Chatbot begins when a user initi
 
 
 # Architecture Design
+The **architecture design** of the CSUSB Podcast Chatbot consists of a **frontend and backend system** working together to process user queries and generate insightful responses. The **frontend** is built using **Streamlit**, which provides a user-friendly interface where users can enter prompts and receive responses. The communication between the frontend and backend is facilitated by **Socket.IO**, ensuring real-time data exchange. In the **backend**, the chatbot utilizes **LangChain**, a framework that orchestrates interactions between different components. It processes user input, retrieves relevant context using **FAISS/Scrapy**, and sends requests to the **LLM Llama 3** via the **Groq API**. The **LLM (Large Language Model) Llama 3** generates responses, which LangChain refines and sends back to the frontend. This architecture enables efficient **context retrieval, natural language understanding, and real-time interaction**, enhancing the chatbot’s ability to analyze podcasts and provide meaningful insights.
+## Frontend (User Interaction Layer)
+The frontend is implemented using Streamlit, a Python-based framework that provides a simple and interactive user interface for seamless communication with the chatbot. Users can enter their queries, such as requests for podcast analysis, and receive structured responses. The interface sends these prompts to the backend through Socket.IO, which facilitates real-time communication, ensuring a smooth and responsive experience.
+## Backend (Processing and Response Generation)
+The backend is responsible for processing user inputs, analyzing podcast data, and generating relevant responses. This involves multiple components working together:
+
+### LangChain Framework
+
+Acts as the core orchestration layer, managing interactions between different backend components.
+Extracts relevant context from external data sources and structures the information for better processing.
+### LLM (Large Language Model) – Llama 3
+
+Uses the Groq API to process natural language queries and generate insightful responses.
+Enhances the chatbot’s ability to summarize podcasts, extract key themes, and perform sentiment analysis.
+### FAISS/Scrapy for Context Retrieval
+
+FAISS (Facebook AI Similarity Search) helps in efficiently retrieving relevant podcast-related content from large datasets.
+Scrapy, a web scraping framework, is used to extract useful information from external sources, enriching the chatbot’s contextual understanding.
+## Overall Workflow
+1.A user submits a query via the Streamlit-based interface.
+
+2.The input is sent to the backend through Socket.IO for real-time processing. 
+
+3.LangChain extracts relevant context and forwards the refined query to Llama 3 via the Groq API.
+
+4.Llama 3 generates a response based on the processed information.
+
+5.If additional context is needed, FAISS/Scrapy retrieves relevant data to enhance the response.
+
+6.The final output is sent back to the frontend, where the user receives structured insights.
+## Conclusion
+This architecture ensures efficient real-time processing, context-aware responses, and seamless user interaction. By integrating NLP, machine learning, and retrieval-based search, the chatbot can analyze podcasts, extract key themes, and provide useful insights for students, educators, and researchers at CSUSB.
+
 ![Architecture diagram](https://github.com/user-attachments/assets/74a94c47-6438-4e8d-99c8-d25f99a2fe64)
 
 
