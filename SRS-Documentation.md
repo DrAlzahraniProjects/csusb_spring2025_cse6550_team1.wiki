@@ -47,28 +47,62 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 # 1. Introduction
  This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant is an AI chatbot designed to help students and faculty interact with CSUSB study podcasts. Users can upload podcast PDFs, and the assistant generates relevant answers to their queries in under three seconds. It uses AI to process the content, provides citations, and allows users to rate responses. The system also implements rate-limiting to manage server resources. Built with Python and Docker, this tool enhances the learning experience by offering quick, accurate answers to podcast-related questions.
 ## 1.1 Purpose
-"The CSUSB Study Podcast Assistant is an AI-powered chatbot designed to help students, faculty, and staff at CSUSB interact more effectively with the university’s study podcasts. Users can upload podcasts in PDF format, which may include transcripts, summaries, or notes derived from the podcast content. After the PDF is uploaded, the chatbot leverages natural language processing and AI models to analyze the content and generate real-time, context-aware responses to user queries. This tool enhances the learning experience by making podcast content more interactive and accessible. Users can ask specific questions about the podcast, and the chatbot will provide accurate answers, offering a dynamic and efficient way to review and understand the material."
-## 1.2 Document Conventions
-This document uses bold text to highlight key system components and concepts, while italics are used for instructions or suggestions. Enumerated lists break down key points and steps, ensuring clarity. Hyperlinks provide access to external references for further context. Additionally, visual aids like diagrams may be included to support the understanding of system features. These conventions ensure the document is clear and accessible to all stakeholders involved in the CSUSB Study Podcast Assistant project.
+This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant, an AI chatbot designed to help students interact with study materials in a conversational format. The chatbot enables users to upload a research paper or textbook chapter in PDF format, generating a discussion between two AI agents (Alpha and Beta) based on the document’s content.
 
+## 1.2 Document Conventions
+* Bold text highlights key terms and definitions
+
+* Italicized text is used for emphasis
+
+* System flow diagrams and architecture diagrams will be included in relevant sections
 
 
 ## 1.3 Intended Audience and Reading Suggestions
-This document is intended for developers, system architects, and project managers involved in the development and deployment of the CSUSB Study Podcast Assistant. It is structured to guide readers through the system requirements, design decisions, and implementation details. Developers and other stakeholders should review both the technical and non-technical sections to ensure alignment throughout the project's lifecycle and successful implementation.
+
+* This document is intended for:
+
+    * Developers implementing the chatbot and backend services
+
+    * CSUSB faculty and students who will use the chatbot
+
+    * System administrators managing server deployment
 
 
 
 ## 1.4 Product Scope
-The CSUSB Study Podcast Assistant enables users to upload a single podcast PDF (up to 10MB) and interact with it via the AI chatbot. The system will provide real-time responses to queries, ensuring that answers are delivered in under 3 seconds. To prevent server overload, rate-limiting will be implemented, and the application will be integrated with the CSUSB CSE department's server. Additionally, a feedback mechanism will be included, allowing users to rate the responses and assess their accuracy and relevance.
+
+* The CSUSB Study Podcast Assistant enables users to:
+
+     * Upload a single PDF file (up to 10MB) for analysis
+
+     * Generate a simulated conversation between two AI agents discussing the document’s content
+
+     * Ask follow-up questions based on the conversation
+
+     * Receive citations from the original text in responses
+
+     * Provide feedback on chatbot accuracy and usability
+
+The system is designed for integration with CSUSB’s CSE servers, ensuring accessibility for CSUSB students. Authentication may be required for internal university use. Rate-limiting will be implemented to prevent system overload and abuse
 
 
 ## 1.5 References
 The references for the CSUSB Study Podcast Assistant project include several key resources and tools. To facilitate text parsing and processing, the project will rely on general guides on Natural Language Processing (NLP) methods and techniques to extract meaningful data from the podcast content. The project will utilize Python libraries such as LangChain for developing the language model, FAISS for performing efficient similarity searches, and Streamlit for building the interactive user interface. Additionally, Generative AI models, such as OpenAI's GPT, will be used to answer user queries by providing responses based on the parsed podcast content, ensuring accurate and context-aware communication.
 # 2. Overall Description
 ## 2.1 Product Perspective
-The CSUSB Study Podcast Assistant is an AI-driven chatbot that uses NLP and generative models to assist with CSUSB podcast content. It integrates with the CSUSB web server, where users can upload a podcast PDF and interact with the content in real-time. This tool will improve the learning experience by providing quick access to key information from podcasts, which otherwise may require lengthy manual review.
-## 2.2 Product Features
-The CSUSB Study Podcast Assistant offers several key features to enhance user interaction. Users can upload a podcast PDF with a size limit of 10MB, which is then processed by the system. The chatbot responds to questions based on the content of the uploaded podcast, providing accurate and contextually relevant answers. Each response includes citations to ensure proper referencing, and users are given the ability to rate answers as correct or incorrect, helping to assess the accuracy of the system. To prevent system overload, a rate limiting feature is implemented, allowing users to ask a maximum of 10 questions per minute. The system is designed to provide answers in under 3 seconds, ensuring a fast and efficient user experience.
+* Users can ask follow-up questions about the uploaded document.
+
+* The chatbot generates responses based on direct retrieval from the document’s content.
+
+* Citations from the original text are provided to maintain accuracy.
+
+## 2.2 Feedback Mechanism
+* Users can rate chatbot responses for accuracy and relevance.
+
+* Feedback data is stored and analyzed periodically to improve response quality.
+
+* A reporting system will be available for users to flag incorrect responses.
+
 ## 2.3 User Classes and Characteristics
 The CSUSB Study Podcast Assistant is designed to cater to three primary user classes. Students are the primary users, utilizing the chatbot to seek assistance with podcast content for academic purposes, such as clarifying complex topics or gathering insights for assignments and studies. Faculty and Staff are secondary users, using the system for teaching or research-related activities, such as reviewing content or enhancing course materials. Lastly, System Administrators are responsible for maintaining the server, ensuring the system's security, and managing the overall operation of the application, including handling updates and monitoring performance. Each user class interacts with the system in distinct ways, with specific roles and needs tailored to their responsibilities.
 ## 2.4 Operating Environment
@@ -86,17 +120,24 @@ The CSUSB Study Podcast Assistant relies on several key assumptions and dependen
 # 3. External Interface Requirements
 
 ## 3.1 User Interfaces
-The user interface of the CSUSB Study Podcast Assistant will be designed to offer an intuitive and smooth experience for all users. It will feature a straightforward file upload button, enabling users to easily upload their podcast PDFs, with clear instructions on accepted file formats and the 10MB size limit. Once the PDF is successfully uploaded, users will interact with the chatbot via a chatbox interface where they can input questions related to the podcast content. The system will then provide clear, concise responses in a dedicated response area. Additionally, users will have the ability to rate the answers as correct or incorrect, helping to refine the accuracy of the system. The interface will be simple and user-friendly, ensuring that all users—students, faculty, and administrators—can navigate the system with ease.
+* Users interact with the chatbot through a web-based UI.
 
+* The UI provides options for file upload, conversation viewing, and feedback submission.
+
+* Chat history will be session-based only, with no long-term storage.
 
 
 ## 3.2 Hardware Interfaces
-The CSUSB Study Podcast Assistant will be hosted on the CSUSB CSE department's web server, which will provide the essential hardware infrastructure for the application. This server will be responsible for hosting the system and must be capable of handling the resource demands of the chatbot, such as processing uploaded podcast PDFs and executing backend operations. The server will be configured to support Docker containers for easy deployment and scalability, as well as the Python environment necessary for running the chatbot’s natural language processing (NLP) tasks. This hardware setup will ensure the system can efficiently manage multiple users, maintaining both responsiveness and optimal performance.
-## 3.3 Software Interfaces
-The CSUSB Study Podcast Assistant relies on several key software interfaces to ensure efficient operation. Python is the core programming language used for backend development, enabling the implementation of AI models, query processing, and data handling. The Streamlit framework is employed to build the interactive user interface, allowing users to seamlessly upload PDFs and interact with the chatbot. To maintain portability and consistency across environments, Docker is used for containerization, ensuring the application can be reliably deployed and run on the server. Additionally, NLP libraries such as LangChain and FAISS are utilized to perform advanced text parsing, process podcast content, and handle user queries based on the uploaded PDFs. Collectively, these software components enable smooth functionality and an effective user experience.
+* The backend server must support Docker for containerized deployment.
 
+* Minimum server requirements: 8GB RAM, quad-core CPU, and SSD storage
+## 3.3  Communication Interfaces
+* WebSockets will be used for real-time chatbot interactions.
 
-## 3.4 Communication Interfaces
+* Supports multiple concurrent user sessions.
+
+* HTTPS will be enforced for secure data transmission.
+
 In the CSUSB Study Podcast Assistant, communication between the frontend and backend will be managed through HTTP/S to ensure secure and reliable data transmission. This will facilitate users in uploading podcast PDFs and sending queries to the backend for processing. For real-time chat functionality, WebSockets will be employed, enabling instantaneous two-way communication between users and the chatbot. WebSockets will maintain a persistent connection, allowing the chatbot to deliver responses without requiring page refreshes, thus improving the user experience with immediate feedback. The combination of HTTP/S for secure file uploads and communication, along with WebSockets for real-time interaction, ensures the system operates efficiently and smoothly. These technologies will also enhance the system's performance and scalability, even under heavy user traffic.
 
 # 4. System Features
@@ -114,13 +155,24 @@ The system will validate uploaded podcast files to ensure they meet format and c
 The system will implement robust checks to ensure that uploaded files meet the necessary content and format requirements before they are accepted. Each file will undergo a validation process to verify that it is in the correct PDF format and does not contain any non-textual content, such as images or corrupted data, that could disrupt the chatbot’s ability to process the information. Additionally, files exceeding the 10MB size limit will be automatically rejected to prevent overloading the system’s storage capacity. To maintain system stability and prevent overload, rate-limiting will also be enforced. Users will be limited to a maximum of 10 questions per minute, ensuring fair usage and allowing the system to handle multiple users simultaneously without degradation in performance. If a user exceeds this limit, an error message will prompt them to wait before submitting more queries. These measures ensure that the system remains efficient, secure, and responsive at all times.
 
 ## 5.3 Security Requirement
-The system will employ secure authentication mechanisms to ensure only authorized users can access the chatbot. HTTPS will be used to protect data during transmission. To prevent DoS attacks, the system will monitor traffic patterns and implement rate-limiting measures. Users will be restricted to a certain number of queries per minute to avoid overload. These measures will ensure system security, data integrity, and availability.
+* All communications will be encrypted using HTTPS.
+
+* User authentication may be required for CSUSB students.
+
+* DoS protection will be implemented through IP-based rate-limiting and automated blocking of suspicious traffic.
+
+* Uploaded files will be scanned for potential security risks.
 ## 5.4 Software Quality Attributes
 The system must be scalable to accommodate a growing number of users and queries without compromising performance. It should be able to handle higher traffic loads by expanding server resources or optimizing processing capabilities. Reliability is crucial, as the chatbot needs to consistently provide accurate and relevant answers to user queries, ensuring a dependable experience. Additionally, the user interface must be designed with usability in mind, offering an intuitive and easy-to-navigate layout that allows users to quickly upload their podcasts, interact with the chatbot, and receive responses with minimal effort.
 # 6. Other Requirements
 Future updates will focus on maintaining the system's core objectives, including fast response times, security, and accessibility. Enhancements will ensure that queries continue to be answered in under 3 seconds and address emerging security threats. Updates will prioritize user data protection and ensure the system remains secure. Accessibility will be considered to ensure ease of use for all users, regardless of technical expertise. All updates will be carefully tested and documented to ensure smooth integration with the existing system.
 # 7. Appendices
 ## **Appendix A: Glossary**
+* AI Agent: The chatbot entities (Alpha and Beta) that generate discussions.
+
+* Rate-Limiting: A security feature that limits the number of user requests to prevent abuse.
+
+* WebSocket: A protocol enabling real-time communication between the frontend and backend.
 
 Retrieval-Augmented Generation (RAG): A technique combining document retrieval and AI responses to provide accurate answers based on uploaded PDFs.  
 LangChain: A framework for building applications with large language models, enabling efficient document parsing and NLP tasks.  
@@ -134,6 +186,9 @@ Visual Studio Code: The IDE used for writing and debugging the chatbot’s code.
 GitHub: A platform for version control, collaboration, and project management of the chatbot’s source code and documentation.
 
 ## **Appendix B: Analysis Models**
+* Burp Suite, ZAP, and Docker Scout will be used for regular security audits.
+
+* Performance testing will be conducted to ensure the chatbot can handle multiple concurrent users efficiently.
 
 The CSUSB Study Podcast Assistant is designed to enhance student learning by providing quick, contextually accurate answers to questions based on uploaded podcast PDFs. It leverages Retrieval-Augmented Generation (RAG) to combine document retrieval with AI-driven responses, ensuring high accuracy. The system processes user queries with LangChain, facilitating natural language understanding and seamless interaction. FAISS ensures efficient retrieval of relevant content from the podcast, and ChatGPT generates detailed, context-sensitive answers, which are presented with citations for easy verification. 
 NeMo Guardrails ensure that all interactions remain within safe and predefined boundaries, preventing inappropriate or irrelevant responses. Additionally, the chatbot includes a feedback system where users can rate responses, helping to fine-tune the accuracy of the AI model over time. The system maintains a quick response time of under 3 seconds, even under heavy load, and implements DoS Protection to prevent excessive queries from overwhelming the system. Security is prioritized through regular vulnerability checks using tools like Burp Suite, ZAP, and Docker Scout, ensuring the application complies with university data protection policies and maintains user privacy and system integrity.
