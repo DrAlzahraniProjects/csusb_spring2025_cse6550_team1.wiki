@@ -88,6 +88,8 @@ The CSUSB Study Podcast Assistant relies on several key assumptions and dependen
 ## 3.1 User Interfaces
 The user interface of the CSUSB Study Podcast Assistant will be designed to offer an intuitive and smooth experience for all users. It will feature a straightforward file upload button, enabling users to easily upload their podcast PDFs, with clear instructions on accepted file formats and the 10MB size limit. Once the PDF is successfully uploaded, users will interact with the chatbot via a chatbox interface where they can input questions related to the podcast content. The system will then provide clear, concise responses in a dedicated response area. Additionally, users will have the ability to rate the answers as correct or incorrect, helping to refine the accuracy of the system. The interface will be simple and user-friendly, ensuring that all users—students, faculty, and administrators—can navigate the system with ease.
 
+
+
 ## 3.2 Hardware Interfaces
 The CSUSB Study Podcast Assistant will be hosted on the CSUSB CSE department's web server, which will provide the essential hardware infrastructure for the application. This server will be responsible for hosting the system and must be capable of handling the resource demands of the chatbot, such as processing uploaded podcast PDFs and executing backend operations. The server will be configured to support Docker containers for easy deployment and scalability, as well as the Python environment necessary for running the chatbot’s natural language processing (NLP) tasks. This hardware setup will ensure the system can efficiently manage multiple users, maintaining both responsiveness and optimal performance.
 ## 3.3 Software Interfaces
