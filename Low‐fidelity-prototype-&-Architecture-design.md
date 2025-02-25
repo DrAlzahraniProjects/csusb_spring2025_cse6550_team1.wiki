@@ -44,7 +44,5 @@ Scrapy, a web scraping framework, is used to extract useful information from ext
 ## Conclusion
 This architecture ensures efficient real-time processing, context-aware responses, and seamless user interaction. By integrating NLP, machine learning, and retrieval-based search, the chatbot can analyze podcasts, extract key themes, and provide useful insights for students, educators, and researchers at CSUSB.
 
-![Architecture diagram](https://github.com/user-attachments/assets/74a94c47-6438-4e8d-99c8-d25f99a2fe64)
-
-
+![Architecture Diagram](https://github.com/user-attachments/assets/b7374ed3-6991-47a7-bf04-8f8011619536)
 
