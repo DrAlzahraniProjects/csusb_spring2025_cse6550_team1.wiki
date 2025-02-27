@@ -109,41 +109,48 @@ The CSUSB Study Podcast Assistant is an interactive, AI-driven application desig
 * Feedback Mechanism: Users can rate responses for accuracy and relevance to improve the system’s performance.
 
 ## 2.3 User Classes and Characteristics
-The CSUSB Study Podcast Assistant is designed to cater to three primary user classes. Students are the primary users, utilizing the chatbot to seek assistance with podcast content for academic purposes, such as clarifying complex topics or gathering insights for assignments and studies. Faculty and Staff are secondary users, using the system for teaching or research-related activities, such as reviewing content or enhancing course materials. Lastly, System Administrators are responsible for maintaining the server, ensuring the system's security, and managing the overall operation of the application, including handling updates and monitoring performance. Each user class interacts with the system in distinct ways, with specific roles and needs tailored to their responsibilities.
+The system serves three distinct user groups:
+
+* Students: The primary users who will interact with the system to clarify study material, get insights for assignments, or better understand research topics.
+* Faculty and Staff: Secondary users who utilize the system for teaching, research, or content creation purposes. They can use the assistant to generate content summaries or enhance lectures.
+* System Administrators: Responsible for maintaining the backend infrastructure, managing server health, performing security updates, and monitoring system performance.
 ## 2.4 Operating Environment
-The CSUSB Study Podcast Assistant will be deployed on the CSUSB CSE department’s web server, ensuring reliable access and performance for all users. The system will operate within a Python environment, utilizing Docker for containerization, which allows for easy deployment, scalability, and environment consistency across different systems. The user interface will be accessed via a web browser, providing a simple and intuitive interaction point for students, faculty, and administrators. On the backend, the system will utilize advanced Natural Language Processing (NLP) techniques to parse the uploaded podcast PDF and generate accurate responses based on the content. Additionally, backend services will manage tasks such as query processing, rate limiting, and citation generation, all running seamlessly within the containerized environment. This setup ensures that the system is both efficient and secure, with the flexibility to scale as needed.
+The CSUSB Study Podcast Assistant will be hosted on CSUSB’s CSE department web servers. It will operate in a Python-based backend within Docker containers to provide scalability, security, and reliability. The web interface will be accessible through standard web browsers, and the system will use Natural Language Processing (NLP) to analyze and process uploaded PDFs and generate real-time answers based on the content.
+
 ## 2.5 Design and Implementation Constraints
-The design and implementation of the CSUSB Study Podcast Assistant are governed by several important constraints to ensure the system operates effectively and efficiently. The File Size Limit restricts users to uploading podcast PDFs that are no larger than 10MB, helping to manage storage capacity and optimize processing time. Additionally, to maintain optimal Server Resources, the system will implement rate-limiting, preventing users from exceeding 10 questions per minute, thus protecting the server from potential overload. Lastly, the Response Time constraint ensures that answers to user queries are provided within 3 seconds, guaranteeing a quick and seamless user experience. These constraints are essential for maintaining system performance, user satisfaction, and overall reliability.
+* Key constraints for system operation:
+
+ * File Size Limit: Each uploaded PDF must be under 10MB to ensure efficient processing.
+ * Rate-Limiting: To prevent server overload, users are limited to 10 queries per minute.
+ * Response Time: The system must generate responses within 3 seconds to maintain a fast, responsive user experience.
 ## 2.6 User Documentation
-Users of the CSUSB Study Podcast Assistant will be provided with a simple, intuitive interface designed for seamless interaction. The User Documentation will be accessible directly through the web interface, offering detailed, step-by-step instructions on how to upload a podcast PDF and interact with the chatbot. The documentation will guide users through the process, starting from uploading the 10MB podcast PDF to asking questions about the content. It will also explain how users can view the chatbot’s responses, rate answers, and cite relevant sections of the podcast. Additionally, the documentation will include troubleshooting tips, such as handling errors related to exceeding the question rate limit. The goal is to make the system accessible and user-friendly for all users, ensuring they can fully utilize the features without issues.
+The system will include user-friendly documentation that will be accessible through the web interface. This will cover:
+
+* Uploading PDFs: Step-by-step instructions for uploading study material.
+* Interacting with the Chatbot: How to ask questions and interact with the conversational agents (Alpha and Beta).
+* Feedback Mechanism: How users can rate the quality of responses and submit feedback for improvement.
+* Troubleshooting: Guidance for resolving common issues such as exceeding rate limits or file upload errors.
+
 
 
 ## 2.7 Assumptions and Dependencies
-The CSUSB Study Podcast Assistant relies on several key assumptions and dependencies to function effectively. It is assumed that users will upload correctly formatted PDFs, as improper formatting could cause issues during processing or when querying the content. The system also depends on the server having sufficient resources to handle the volume of user queries, ensuring the chatbot remains responsive and efficient. This includes adequate processing power and storage to manage PDF uploads, execute real-time natural language processing tasks, and handle concurrent user interactions. When these conditions are met, the system is expected to operate optimally, delivering a seamless and efficient user experience.
+* PDF Formatting: It is assumed that users will upload correctly formatted PDF files, with clear, readable text.
+* Server Resources: The system assumes that the hosting servers will have sufficient resources (e.g., processing power, RAM) to manage concurrent users and process large PDFs.
+* Network Stability: A stable internet connection is required for seamless interaction with the system.
 
 
 # 3. External Interface Requirements
 
 ## 3.1 User Interfaces
-* Users interact with the chatbot through a web-based UI.
-
-* The UI provides options for file upload, conversation viewing, and feedback submission.
-
-* Chat history will be session-based only, with no long-term storage.
+* Web-based Interface: The system will feature an intuitive user interface that allows users to upload PDFs, ask questions, view responses, and provide feedback.
+* Conversation Display: Responses generated by Alpha and Beta will be shown in a chat-like format for easy interaction.
 
 
 ## 3.2 Hardware Interfaces
-* The backend server must support Docker for containerized deployment.
-
-* Minimum server requirements: 8GB RAM, quad-core CPU, and SSD storage
+* Backend Server: Minimum requirements: 8GB RAM, quad-core CPU, SSD storage, and Docker support for containerized deployment.
 ## 3.3  Communication Interfaces
-* WebSockets will be used for real-time chatbot interactions.
-
-* Supports multiple concurrent user sessions.
-
-* HTTPS will be enforced for secure data transmission.
-
-In the CSUSB Study Podcast Assistant, communication between the frontend and backend will be managed through HTTP/S to ensure secure and reliable data transmission. This will facilitate users in uploading podcast PDFs and sending queries to the backend for processing. For real-time chat functionality, WebSockets will be employed, enabling instantaneous two-way communication between users and the chatbot. WebSockets will maintain a persistent connection, allowing the chatbot to deliver responses without requiring page refreshes, thus improving the user experience with immediate feedback. The combination of HTTP/S for secure file uploads and communication, along with WebSockets for real-time interaction, ensures the system operates efficiently and smoothly. These technologies will also enhance the system's performance and scalability, even under heavy user traffic.
+* WebSockets: For real-time communication between the user interface and backend system.
+* HTTPS: All data transmission between users and the server will be encrypted using HTTPS for security.
 
 # 4. System Features
 ## 4.1 System Feature 1: Query Answering
