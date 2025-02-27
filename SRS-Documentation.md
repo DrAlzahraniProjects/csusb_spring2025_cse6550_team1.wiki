@@ -154,31 +154,24 @@ The system will include user-friendly documentation that will be accessible thro
 
 # 4. System Features
 ## 4.1 System Feature 1: Query Answering
-* Users can ask follow-up questions about the uploaded document.
-
-* The chatbot generates responses based on direct retrieval from the document’s content.
-
-* Citations from the original text are provided to maintain accuracy.
+* Functionality: Users can input follow-up questions about the uploaded PDF content.
+* Response Generation: The system will use AI (GPT) to generate responses based on the document's content.
+* Citations: Each response will include citations to relevant sections of the document to maintain academic integrity.
 
 
 ## 4.2 System Feature 2: Feedback Mechanism
-* Users can rate chatbot responses for accuracy and relevance.
-
-* Feedback data is stored and analyzed periodically to improve response quality.
-
-* A reporting system will be available for users to flag incorrect responses.
+* Rating System: Users will be able to rate responses based on accuracy and relevance.
+* Data Collection: Feedback will be collected to improve response quality and enhance the user experience.
 # 5. Other Nonfunctional Requirements
 ## 5.1 Performance Requirements
-* The system will validate uploaded podcast files to ensure they meet format and content standards.
-
-* Files larger than 10MB will be rejected to maintain performance.
-
-* Rate-limiting will restrict users to 10 questions per minute.
+* File Validation: Uploaded PDFs must meet content and format standards.
+* Rate Limiting: Users are allowed up to 10 queries per minute to prevent overload.
+* Response Time: The system will provide answers to user queries in under 3 seconds.
 
 ## 5.2 Safety Requirements
-* File validation will ensure uploaded documents are properly formatted and contain text-based content.
-
-* Users exceeding query limits will receive an error message prompting them to wait before submitting additional queries.
+* Encryption: All user communications will be encrypted using HTTPS.
+* User Authentication: Internal users (CSUSB students/faculty) may be required to authenticate.
+* DoS Protection: The system will implement IP-based rate limiting and automated blocking of suspicious traffic.
 ## 5.3 Security Requirement
 * All communications will be encrypted using HTTPS.
 
