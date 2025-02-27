@@ -45,55 +45,68 @@ Course: CSE 6550: Software Engineer Concepts Spring 2025
 6.[Other Requirements](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#other-requirements)  
 7.[Appendices](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1/wiki/SRS-Documentation#appendices)  
 # 1. Introduction
-This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant, an AI chatbot designed to help students and faculty interact with CSUSB study podcasts. Users can upload podcast transcripts in PDF format, and the assistant generates relevant answers to their queries in under three seconds. The system processes the content using AI, provides citations, and allows users to rate responses. Rate-limiting mechanisms manage server resources efficiently. Built with Python and Docker, this tool enhances the learning experience by offering quick, accurate answers to podcast-related questions.
+This Software Requirements Specification (SRS) document defines the requirements and specifications for the CSUSB Study Podcast Assistant, an AI-powered tool designed to transform PDF documents (e.g., research papers, textbooks) into an interactive, oral conversation between two AI agents—Alpha and Beta. The system allows users to upload PDFs of academic content, generating dynamic discussions about the document’s material, which helps students and faculty engage with the content in a conversational format. By integrating AI, it allows for real-time query answering, providing citations, and maintaining efficient server performance. Built using Python, Docker, and cutting-edge technologies, this tool aims to enhance academic learning by facilitating quick and easy interactions with study materials.
 ## 1.1 Purpose
-This Software Requirements Specification (SRS) document describes the requirements and specifications for the CSUSB Study Podcast Assistant, an AI chatbot designed to help students interact with study materials in a conversational format. The chatbot enables users to upload a research paper or textbook chapter in PDF format, generating a discussion between two AI agents (Alpha and Beta) based on the document’s content.
-
+This document outlines the functional and non-functional requirements for the CSUSB Study Podcast Assistant, an AI-driven tool that allows students and faculty to engage with academic study materials in a conversational format. The primary objective of the system is to upload a research paper, chapter, or textbook section in PDF format, then generate an interactive conversation between two AI agents (Alpha and Beta) based on the content of the uploaded file. Users can query the system, receive accurate and prompt answers, and cite references from the document, all within a seamless, user-friendly interface.
 ## 1.2 Document Conventions
-* Bold text highlights key terms and definitions
+* Bold text: Emphasizes key terms and definitions (e.g., “AI Agent,” “PDF Upload”).
 
-* Italicized text is used for emphasis
+* Italicized text: Used for emphasis on key points or phrases.
 
-* System flow diagrams and architecture diagrams will be included in relevant sections
+* Diagrams (e.g., system flow diagrams, architecture diagrams) will be incorporated into relevant sections to visually represent system interactions.
 
 
 ## 1.3 Intended Audience and Reading Suggestions
 
 * This document is intended for:
 
-    * Developers implementing the chatbot and backend services
+* Developers responsible for implementing the backend services and chatbot functionality.
 
-    * CSUSB faculty and students who will use the chatbot
+* CSUSB students and faculty who will utilize the tool to interact with academic materials in a conversational format.
 
-    * System administrators managing server deployment
+* System Administrators who will oversee server deployment, ensure security, and manage system performance.
 
 
 
 ## 1.4 Product Scope
 
-* The CSUSB Study Podcast Assistant enables users to:
+* The CSUSB Study Podcast Assistant allows users to:
 
-     * Upload a single PDF file (up to 10MB) for analysis
+* Upload a PDF file (up to 10MB) containing study material.
 
-     * Generate a simulated conversation between two AI agents discussing the document’s content
+* Generate a dynamic conversation between two AI agents (Alpha and Beta) based on the document’s content.
 
-     * Ask follow-up questions based on the conversation
+* Ask follow-up questions about the material, receiving real-time, AI-generated answers.
 
-     * Receive citations from the original text in responses
+* Provide citations from the original PDF content in the responses for academic reference.
 
-     * Provide feedback on chatbot accuracy and usability
+* Rate responses and provide feedback to enhance system performance and chatbot accuracy.
 
-The system is designed for integration with CSUSB’s CSE servers, ensuring accessibility for CSUSB students. Authentication may be required for internal university use. Rate-limiting will be implemented to prevent system overload and abuse
+The system is designed for deployment within CSUSB’s internal infrastructure, with user authentication and rate-limiting mechanisms to ensure efficient use and prevent server overload.
+
+
 
 
 ## 1.5 References
-The CSUSB Study Podcast Assistant project utilizes several key technologies, including Python, LangChain for document processing, FAISS for similarity search, and OpenAI’s GPT for AI-driven responses. The frontend is built using Streamlit, while Docker is used for containerization, ensuring deployment consistency. Security tools like Burp Suite and ZAP will be used for vulnerability assessments.
+* The CSUSB Study Podcast Assistant integrates the following technologies:
+
+* Python: Core language for backend logic and AI functionality.
+* LangChain: A framework for handling document processing and transforming PDF content into query-answerable formats.
+* FAISS: For similarity search and efficient document retrieval.
+* OpenAI’s GPT: To generate conversational responses based on the PDF content.
+* Streamlit: Framework used to create the user interface
+* Docker: Containerization for deployment consistency.
+
 # 2. Overall Description
 ## 2.1 Product Perspective
-The Product Perspective section is already integrated into the document under **System Features** and **External Interface Requirements**. However, if you need a separate **Product Perspective** section, it can be added under the introduction. Let me know if you want me to include it explicitly in the document.
+The CSUSB Study Podcast Assistant is an interactive, AI-driven application designed to provide a conversational way for students and faculty to engage with study materials. By processing PDF documents, the system generates oral dialogues between two agents, Alpha and Beta, who discuss key concepts, answer user queries, and provide academic references. The system operates within CSUSB’s CSE infrastructure and is designed for seamless interaction through a web interface.
 
 ## 2.2 Product Features
-The **Product Features** section is already covered under **System Features** in your document. However, if you need a standalone **Product Features** section, it can be explicitly added. Let me know if you want me to restructure the document to include it separately.
+* PDF Upload: Users can upload a single PDF file (up to 10MB).
+* Conversation Generation: Alpha and Beta generate an oral conversation based on the document’s content.
+* Interactive Query System: Users can ask follow-up questions and receive contextually relevant answers.
+* Citations: Responses will include citations to the relevant sections of the document.
+* Feedback Mechanism: Users can rate responses for accuracy and relevance to improve the system’s performance.
 
 ## 2.3 User Classes and Characteristics
 The CSUSB Study Podcast Assistant is designed to cater to three primary user classes. Students are the primary users, utilizing the chatbot to seek assistance with podcast content for academic purposes, such as clarifying complex topics or gathering insights for assignments and studies. Faculty and Staff are secondary users, using the system for teaching or research-related activities, such as reviewing content or enhancing course materials. Lastly, System Administrators are responsible for maintaining the server, ensuring the system's security, and managing the overall operation of the application, including handling updates and monitoring performance. Each user class interacts with the system in distinct ways, with specific roles and needs tailored to their responsibilities.
