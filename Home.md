@@ -1,7 +1,7 @@
 # CSUSB Study Podcast Assistant Chatbot 
  * ## Project Overview
 
-     The CSUSB Study Podcast Assistant is an AI-driven tool that transforms academic PDFs into engaging podcast-style discussions. It utilizes LangChain and FAISS for document retrieval, Llama 3 (via Groq API) for conversation generation, and WebSockets (Socket.IO) for real-time interaction. Two AI agents, Alpha and Beta, analyze and discuss the uploaded content, enhancing learning through dynamic dialogue. The system is Dockerized for deployment on the CSE department web server (team1s25) and incorporates security measures like DoS protection and vulnerability scanning. Designed for efficiency, it delivers accurate, real-time responses in under three seconds.
+     The CSUSB Study Podcast Assistant is an AI-driven tool that transforms academic PDFs into engaging podcast-style discussions. It utilizes LangChain and FAISS for document retrieval, Llama 3 (via Groq API) for conversation generation, and WebSockets (Socket.IO) for real-time interaction. Two AI agents, Alpha and Beta, analyze and discuss the uploaded content, enhancing learning through dynamic dialogue. The system is Dockerized for deployment on the CSE department web server (team1s25) and incorporates security measures like DoS protection and vulnerability scanning. Designed for efficiency, it delivers accurate, real-time responses in under three seconds
 
  * ## Key Features
   * A Retrieval-Augmented Generation (RAG) chatbot with document handling capabilities.
