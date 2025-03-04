@@ -165,7 +165,7 @@ The system will include user-friendly documentation that will be accessible thro
 * Rating System: Users will be able to rate responses based on accuracy and relevance.
 * Data Collection: Feedback will be collected to improve response quality and enhance the user experience.
 # Fig. 2: Architecture Diagram
-
+![Architecture Diagram(SE)](https://github.com/user-attachments/assets/1d9351c3-9f43-4a5a-9cf3-291ca03e6781)
 # 5. Other Nonfunctional Requirements
 ## 5.1 Performance Requirements
 * File Validation: Uploaded PDFs must meet content and format standards.
