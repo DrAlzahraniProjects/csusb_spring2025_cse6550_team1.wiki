@@ -38,8 +38,7 @@ The CSUSB Study Podcast Assistant transforms academic texts into structured, que
 
 
 
-
-![image](https://github.com/user-attachments/assets/55168a15-2f38-4f7d-b029-10e784d65016)
+![image](https://github.com/user-attachments/assets/f49c65ca-1fc3-42c8-aa9a-f104fdb7a676)
 
 
 # Architecture Design
