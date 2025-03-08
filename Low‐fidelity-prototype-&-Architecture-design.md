@@ -3,7 +3,8 @@
 
 
 
-![image](https://github.com/user-attachments/assets/55168a15-2f38-4f7d-b029-10e784d65016)
+![Screenshot (255)](https://github.com/user-attachments/assets/20f0eff4-594e-47fb-92a8-cf62bc28bb52)
+
 
 
 # Architecture Design
