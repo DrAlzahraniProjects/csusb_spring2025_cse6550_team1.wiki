@@ -69,6 +69,7 @@ This architecture ensures:
 * Context-aware question-answer responses between AI agents (Alpha and Beta).
 * Seamless interaction for users to engage with the AI-generated dialogue.
 
-![Architecture Diagram(SE)](https://github.com/user-attachments/assets/1d9351c3-9f43-4a5a-9cf3-291ca03e6781)
+![SE DIAGRAM](https://github.com/user-attachments/assets/4d744bbc-15b2-4218-b0fd-a8c386cb583d)
+
 
 
