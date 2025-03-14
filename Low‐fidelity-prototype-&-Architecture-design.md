@@ -9,7 +9,8 @@
 
 # Architecture Design
 
-![Screenshot (254)](https://github.com/user-attachments/assets/7dd61267-bcba-49d0-8d25-1efa27409c45)
+![SE DIAGRAM](https://github.com/user-attachments/assets/5c79ec6e-d3a1-46ac-80e3-95abebb92d43)
+
 
 
 
