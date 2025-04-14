@@ -59,5 +59,37 @@
 
    The bot could answer the question and gave a detailed list of sites and places where the user could upload their podcast. The bot also gave a summary on what each site offers in terms of podcasts, while also stating some requirements and preferences for the user to follow.
 
+# Project File & Directory Overview
+
+This document provides an overview of the project structure and the files used within.
+
+## File/Folder Descriptions<html>
+
+|File/Folder| Description |
+|----------------|--------|
+|data/|Directory for storing raw or processed data (e.g., scraped content or structured text).|
+|index/	 |       Directory containing index files used for fast similarity search or data lookup.
+|index.faiss|	Binary FAISS file storing high-dimensional vector embeddings for efficient semantic search.|
+|index.pkl|	Pickle file storing metadata or object mappings for use with the FAISS index.|
+|output.json|	JSON file containing processed results such as text content, predictions, or metadata.|
+|build_embeddings.py|	Script to convert text data into embeddings using NLP models and build the FAISS index.|
+|goabroad_spider.py|	Scrapy spider crawls goabroad.csusb.edu, extracts metadata, cleans and segments text, and follows internal links.|
+|.gitattributes|	It change line endings for shell scripts .|
+|.gitignore|	Lists files and directories to be excluded from version control (e.g., temporary files).|
+|Dockerfile|	Sets up a Python environment with Apache to proxy requests to a Streamlit app, installing dependencies and configuring theming and port settings..|
+|README.md|	Markdown documentation file that explains the project, setup instructions, and usage.|
+|app.py	|        Main application backend script for handling user queries and interacting with the index.|
+|cleanup.sh|	Prune unused Docker images and containers.|
+|flowchart.svg|	Diagram illustrating the project architecture and workflow — helpful for visual understanding.|
+|launch.sh|	Shell script that launches the application or supporting services like the web server.|
+|progress.md|	It defines the contribution for project of each team members for that week.|
+|requirements.txt|	List of required Python packages — used for setting up the environment via pip.|
+|websocket_server.py|	Handles real-time communication between the client and server using WebSocket protocol.|
+
+***
+
+
+
  * ## Repository
    [csusb_spring2025_cse6550_team1](https://github.com/DrAlzahraniProjects/csusb_spring2025_cse6550_team1)
+> 
