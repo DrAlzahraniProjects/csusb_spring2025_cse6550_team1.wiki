@@ -1,14 +1,11 @@
 # CSUSB Study Podcast Assistant Chatbot 
  * ## Project Overview
 
-     The CSUSB Study Podcast Assistant is an AI-driven tool that transforms academic PDFs into engaging podcast-style discussions. It utilizes LangChain and FAISS for document retrieval, Llama 3 (via Groq API) for conversation generation, and WebSockets (Socket.IO) for real-time interaction. Two AI agents, Alpha and Beta, analyze and discuss the uploaded content, enhancing learning through dynamic dialogue. The system is Dockerized for deployment on the CSE department web server (team1s25) and incorporates security measures like DoS protection and vulnerability scanning. Designed for efficiency, it delivers accurate, real-time responses in under three seconds
+     The CSUSB Study Podcast Assistant is an AI-driven tool that transforms academic PDFs into engaging podcast-style discussions. It utilizes LangChain and Streamlit for document retrieval, Llama 3 (via Groq API) for conversation generation, and Edge-TTS for real-time audio output. Two AI agents, Alpha and Beta, analyze and discuss the uploaded content, enhancing learning through dynamic dialogue. The system is Dockerized for deployment on the CSE department web server (team1s25) and incorporates security measures like DDoS protection and vulnerability scanning. Designed for efficiency, it delivers accurate, real-time responses.
 
  * ## Key Features
-  * A Retrieval-Augmented Generation (RAG) chatbot with document handling capabilities.
 
-  * Leverages LangChain, FAISS, and Llama 3 for efficient operation.
-
-  * Delivers responses with relevant citations and highlighted sections from the documents.
+  * Leverages LangChain and Llama 3 for efficient operation.
 
   * Integrates security features such as DoS protection and vulnerability scanning to ensure robustness.
 
@@ -16,11 +13,9 @@
 
 * ## Technologies Used
 
- * Python, Streamlit, Docker, LangChain, FAISS, Llama 3, Scrapy
+ * Python, Streamlit, Docker, LangChain, Llama 3, Edge-TTS,
 
  * Security Tools: Burp Suite Community Edition (BSCE), Zed Attack Proxy (ZAP), Docker Scout
-
- * Real-time Communication (for podcast bot only): WebSockets (using Socket.IO with Node.js)
 
 * ## Questions the bot can not answer:
  * Who is the current president of CSUSB?
@@ -68,13 +63,13 @@ This document provides an overview of the project structure and the files used w
 |File/Folder| Description |
 |----------------|--------|
 |streamlit|	Sets the maximum file upload size in Streamlit to 10MB.|
-|logo|	Implementing a text-based dialogue between two AI agents: Alpha and Beta.|
+|logo|	Stores the CSUSB logo to brand the app as a CSUSB app.|
+|pdf|	Stores the sample PDF for users to use incase they do not have one.|
 |Dockerfile|	To deploy a Streamlit app with Apache proxy support and TTS dependencies on port 2501.|
 |README.md|	Markdown document that outlines the project details, installation steps, and how to operate the application.|
 |app.py	|       Main Streamlit application script for managing PDF uploads, AI podcast dialogue, TTS playback, and chatbot interactions.|
 |docker-clean.sh|	Clean up unused Docker images and containers.|
 |docker-launch.sh|	Shell script that builds, cleans up, and runs a Docker container with API key and port configurations.|
-|progress.md|	It defines the contribution for project of each team members for that week.|
 |requirements.txt|	List of required Python packages — used for setting up the environment via pip.|
 
 ***
