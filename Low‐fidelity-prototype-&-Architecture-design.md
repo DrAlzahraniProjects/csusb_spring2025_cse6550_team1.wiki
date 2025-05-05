@@ -1,10 +1,7 @@
 
 # Low-fidelity prototype 
 
-
-
-![Screenshot (255)](https://github.com/user-attachments/assets/20f0eff4-594e-47fb-92a8-cf62bc28bb52)
-
+![Updated_Lowfidelity_diagram](https://github.com/user-attachments/assets/9aaddc25-128f-4ec2-a966-6eceba7ff591)
 
 
 # Architecture Design
